@@ -123,54 +123,7 @@ window.SITE = {
                reels { items: [{src | video, alt}], caption? }  (tall/phone items)
      ------------------------------------------------------------------ */
   projects: [
-    {
-      slug: 'nirmano',
-      title: 'Nirmano Creative Studio',
-      year: '2025 – 2026',
-      role: 'Founder & creative director',
-      context: 'Final-year project & studio launch',
-      tags: ['Brand Identity', 'Creative Direction', 'Strategy'],
-      summary: 'My own boutique, creative-direction-led studio for soulful brands. Identity system, 49-page brand guideline, pitch deck, launch content and an exhibition.',
-      cover: { src: 'assets/img/nirmano/cover.jpg', alt: 'The nirmano arch logomark over soft desert dunes', position: '35% 50%' },
-      hero: { src: 'assets/img/nirmano/exhibition.jpg', alt: 'Shikha presenting the nirmano creative studio exhibition stand with arched panels', position: '50% 45%' },
-      hover: { video: 'assets/video/nirmano-reel.mp4' },
-      link: { label: 'Visit the studio', url: 'https://nirmanocreativestudio.framer.website/' },
-      intro: 'nirmano is a multi-sensory, creative-direction-led studio for emotionally resonant, soulful brands, sitting at the bridge between inspiration and introspection. I built it end to end: the identity system and brand guideline, the business plan and pitch deck, the first social content, and an exhibition to introduce the studio in person.',
-      blocks: [
-        { type: 'full', src: 'assets/img/nirmano/guide-01.jpg', alt: 'Cover of the nirmano brand identity guideline', caption: 'Brand identity guideline, 49 pages' },
-        { type: 'text', title: 'The essence', body: 'nirmano helps brands look beautiful and feel deeply aligned. Every brand world it builds is multi-sensory, emotional and calm: visual systems that invite serenity, balance and presence. The studio’s own identity had to live up to that promise first.' },
-        { type: 'pair', items: [
-          { src: 'assets/img/nirmano/guide-14.jpg', alt: 'The nirmano logomark on a cream background' },
-          { src: 'assets/img/nirmano/guide-20.jpg', alt: 'The nirmano logo lockup with wordmark' },
-        ] },
-        { type: 'full', src: 'assets/img/nirmano/guide-27.jpg', alt: 'nirmano colour system page with sand, brown and gold swatches', caption: 'Colour system' },
-        { type: 'pair', items: [
-          { src: 'assets/img/nirmano/guide-28.jpg', alt: 'nirmano colour swatches with values' },
-          { src: 'assets/img/nirmano/guide-31.jpg', alt: 'nirmano typography specimen' },
-        ] },
-        { type: 'full', src: 'assets/img/nirmano/guide-36.jpg', alt: 'nirmano brand pattern built from the arch logomark', caption: 'Brand assets' },
-        { type: 'pair', items: [
-          { src: 'assets/img/nirmano/guide-39.jpg', alt: 'nirmano photography direction: quiet, grounded, gently observational' },
-          { src: 'assets/img/nirmano/guide-41.jpg', alt: 'nirmano imagery moodboard of warm, textured photographs' },
-        ] },
-        { type: 'quote', text: 'We sit at the bridge between inspiration and introspection, helping brands look beautiful and feel deeply aligned.', cite: 'nirmano pitch deck' },
-        { type: 'pair', ratio: '4 / 5', items: [
-          { src: 'assets/img/mockups/macbook-table.jpg', alt: 'The nirmano website on a MacBook Pro on a wooden table' },
-          { src: 'assets/img/mockups/iphone-desk.jpg', alt: 'nirmano on an iPhone standing on a sunlit wooden desk' },
-        ] },
-        { type: 'reels', caption: 'Launch content: studio reel and the Dzuwa Safari Lodge identity reel', items: [
-          { src: 'assets/img/mockups/instagram-light.jpg', alt: 'nirmanocreativestudio Instagram profile in light mode' },
-          { video: 'assets/video/nirmano-reel.mp4', alt: 'nirmano studio reel: soft linen curtains moving in the light' },
-          { video: 'assets/video/dzuwa-reel.mp4', alt: 'Dzuwa Safari Lodge identity reel with impala, colour palette and pattern' },
-          { src: 'assets/img/mockups/instagram-dark.jpg', alt: 'nirmanocreativestudio Instagram profile in dark mode' },
-        ] },
-        { type: 'text', title: 'The business', body: 'Alongside the identity I wrote a full business plan and pitch deck: the problem (founders juggling freelancers with no shared creative soul), the solution (a single creative-direction hub), services and packages, target clients in boutique hospitality, the competitor landscape and a five-year roadmap.' },
-        { type: 'pair', items: [
-          { src: 'assets/img/nirmano/deck-02.jpg', alt: 'Pitch deck welcome page describing nirmano as a boutique design studio' },
-          { src: 'assets/img/nirmano/deck-07.jpg', alt: 'Pitch deck services and packages page' },
-        ] },
-      ],
-    },
+    
 
     {
       slug: 'chaiyay',
