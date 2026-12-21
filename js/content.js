@@ -16,8 +16,6 @@ window.SITE = {
     linkedin: 'https://www.linkedin.com/in/shikha-j/',
     instagram: 'https://www.instagram.com/shikhalogue/',
     instagramHandle: '@shikhalogue',
-    studio: 'https://nirmanocreativestudio.framer.website/',
-  },
 
   hero: {
     title: ['Brands that feel like something.', 'For soulful brands that want to be felt, not just seen.'],
@@ -33,7 +31,7 @@ window.SITE = {
   ],
 
   about: {
-    lead: 'I’m Shikha, a creative director and brand designer. I build calm, soulful brand worlds where identity, imagery and story speak the same language, so every touchpoint feels like it belongs.',
+    lead: 'hey there! i’m Shikha, a creative director and brand designer. i build calm, soulful brand worlds where identity, imagery and story speak the same language, so every touchpoint feels like it belongs.',
     portrait: { src: 'assets/img/me/graduation-seated.jpg', alt: 'Shikha in a black graduation gown, sitting on a white studio floor holding her cap', w: 1066, h: 1600 },
     facts: [
       { label: 'Currently', value: 'Founder & creative director of Nirmano Creative Studio' },
