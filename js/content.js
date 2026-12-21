@@ -10,30 +10,29 @@
 
 window.SITE = {
   name: 'shikha',
-  role: 'Creative director & brand designer',
+  role: 'creative director & brand designer',
   email: 'shikhalogue@gmail.com',
   links: {
     linkedin: 'https://www.linkedin.com/in/shikha-j/',
     instagram: 'https://www.instagram.com/shikhalogue/',
     instagramHandle: '@shikhalogue',
-    studio: 'https://nirmanocreativestudio.framer.website/',
   },
 
   hero: {
-    title: ['Brands that feel like something.', 'For soulful brands that want to be felt, not just seen.'],
-    text: 'I’m a creative director and brand designer building calm, multi-sensory brand worlds, from identity to imagery to story.',
+    title: ['crafting brands that feel.', 'for soulful brands that want to be felt, not just seen.'],
+    text: 'creative director and brand designer building calm, multi-sensory brand worlds, from identity to imagery to story.',
     label: 'creative director & brand designer',
   },
 
   // The three statements that appear one by one on the dark scroll section
   statements: [
-    'Why should a brand feel like something?',
-    'People forget what they saw. They remember how it made them feel.',
-    'A brand isn’t just a logo. It’s a world people want to step into.',
+    'why should a brand feel like something?',
+    'people forget what they saw. they remember how it made them feel.',
+    'a brand isn’t just a logo. it’s a world people want to step into.',
   ],
 
   about: {
-    lead: 'I’m Shikha, a creative director and brand designer. I build calm, soulful brand worlds where identity, imagery and story speak the same language, so every touchpoint feels like it belongs.',
+    lead: 'hey there! i’m Shikha, a creative director and brand designer. i build calm, soulful brand worlds where identity, imagery and story speak the same language, so every touchpoint feels like it belongs.',
     portrait: { src: 'assets/img/me/graduation-seated.jpg', alt: 'Shikha in a black graduation gown, sitting on a white studio floor holding her cap', w: 1066, h: 1600 },
     facts: [
       { label: 'Currently', value: 'Founder & creative director of Nirmano Creative Studio' },
@@ -43,15 +42,15 @@ window.SITE = {
       { label: 'Open to', value: 'Full-time roles, freelance projects & collaborations' },
     ],
     photos: [
-      { src: 'assets/img/me/graduation-peace.jpg', alt: 'Shikha in a graduation gown holding up her cap and making a peace sign', caption: 'Graduation day', w: 1066, h: 1600 },
-      { src: 'assets/img/me/dubai.jpg', alt: 'Shikha smiling by the water in front of a city skyline in Dubai', caption: 'Dubai', w: 1600, h: 900 },
-      { src: 'assets/img/me/behind-the-lens.jpg', alt: 'Shikha with a camera around her neck and a backpack, outdoors under a blue sky', caption: 'Behind the lens', w: 1280, h: 1600 },
+      { src: 'assets/img/me/graduation-peace.jpg', alt: 'Shikha in a graduation gown holding up her cap and making a peace sign', caption: 'graduation day', w: 1066, h: 1600 },
+      { src: 'assets/img/me/dubai.jpg', alt: 'Shikha smiling by the water in front of a city skyline in Dubai', caption: 'simply living', w: 1600, h: 900 },
+      { src: 'assets/img/me/behind-the-lens.jpg', alt: 'Shikha with a camera around her neck and a backpack, outdoors under a blue sky', caption: 'behind the lens', w: 1280, h: 1600 },
     ],
   },
 
   services: [
     {
-      title: 'Brand Identity',
+      title: 'brand identity',
       text: 'Vision, strategy, logo, typography, colour and guidelines: foundations that evoke serenity, emotional depth and connection.',
       media: { src: 'assets/img/mockups/ipad.jpg', alt: 'A brand guideline open on an iPad resting on textured fabric' },
     },
