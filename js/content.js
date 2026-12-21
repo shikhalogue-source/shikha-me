@@ -123,8 +123,6 @@ window.SITE = {
                reels { items: [{src | video, alt}], caption? }  (tall/phone items)
      ------------------------------------------------------------------ */
   projects: [
-    
-
     {
       slug: 'chaiyay',
       title: 'Chaiyay',
