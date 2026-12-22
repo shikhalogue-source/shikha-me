@@ -163,7 +163,7 @@
   (function () {
     var a = document.getElementById('bgm');
     var b = document.getElementById('bgm-toggle');
-    a.volume = 0.5;
+    a.volume = 1;
     b.addEventListener('click', function () {
       if (a.paused) { a.play(); b.textContent = 'sound on'; b.setAttribute('aria-pressed', 'true'); }
       else { a.pause(); b.textContent = 'sound off'; b.setAttribute('aria-pressed', 'false'); }
