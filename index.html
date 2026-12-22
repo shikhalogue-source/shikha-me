@@ -154,23 +154,7 @@
   <script src="js/content.js"></script>
   <script src="js/gradient.js"></script>
   <script src="js/main.js"></script>
-<audio id="bgm" src="assets/nastelbom-ambient-cinematic-650925.mp3" loop preload="none"></audio>
-<button id="bgm-toggle" type="button" aria-pressed="false"
-  style="position:fixed;bottom:20px;right:20px;z-index:50;background:none;border:1px solid currentColor;border-radius:999px;padding:8px 14px;font:inherit;cursor:pointer;color:inherit">
-  sound on
-</button>
-<script>
-  (function () {
-    var a = document.getElementById('bgm');
-    var b = document.getElementById('bgm-toggle');
-    a.volume = 0.9;
-    function setOn() { b.textContent = 'sound off'; b.setAttribute('aria-pressed', 'true'); }
-    function setOff() { b.textContent = 'sound on'; b.setAttribute('aria-pressed', 'false'); }
-    b.addEventListener('click', function () {
-      if (a.paused) { a.play(); setOn(); }
-      else { a.pause(); setOff(); }
-    });
-  })();
+  <script src="js/music.js"></script>
 </script>
 </body>
 </html>
