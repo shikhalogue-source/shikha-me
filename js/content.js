@@ -32,17 +32,16 @@ window.SITE = {
   ],
 
   about: {
-    lead: 'hey there! i’m Shikha, a creative director and brand designer. i build calm, soulful brand worlds where identity, imagery and story speak the same language, so every touchpoint feels like it belongs.',
+    lead: 'hey there! i’m shikha, a creative director and brand designer. i build calm, soulful brand worlds where identity, imagery and story speak the same language, so every touchpoint feels like it belongs.',
     portrait: { src: 'assets/img/me/graduation-seated.jpg', alt: 'Shikha in a black graduation gown, sitting on a white studio floor holding her cap', w: 1066, h: 1600 },
     facts: [
       { label: 'Currently', value: 'Founder & creative director of Nirmano Creative Studio' },
       { label: 'Background', value: 'Graphic design graduate' },
       { label: 'Disciplines', value: 'Brand identity, creative direction, packaging, photography & film, social content, soundscape curation' },
-      { label: 'Tools', value: 'Adobe Illustrator, Premiere Pro, Affinity, Framer' },
+      { label: 'Tools', value: 'Adobe Illustrator, Premiere Pro, Affinity,' },
       { label: 'Open to', value: 'Full-time roles, freelance projects & collaborations' },
     ],
     photos: [
-      { src: 'assets/img/me/graduation-peace.jpg', alt: 'Shikha in a graduation gown holding up her cap and making a peace sign', caption: 'graduation day', w: 1066, h: 1600 },
       { src: 'assets/img/me/dubai.jpg', alt: 'Shikha smiling by the water in front of a city skyline in Dubai', caption: 'simply living', w: 1600, h: 900 },
       { src: 'assets/img/me/behind-the-lens.jpg', alt: 'Shikha with a camera around her neck and a backpack, outdoors under a blue sky', caption: 'behind the lens', w: 1280, h: 1600 },
     ],
@@ -87,7 +86,7 @@ window.SITE = {
     },
     {
       q: 'What does working together look like?',
-      a: 'It starts with the brand’s essence: who it’s for, how it should feel and what it stands for. From there I build the identity, extend it into a full world of imagery, content and touchpoints, and finish with a guideline so it stays consistent.',
+      a: 'It starts with the brand’s essence: who it’s for, how it should feel and what it stands for. From there i build the identity, extend it into a full world of imagery, content and touchpoints, and finish with a guideline so it stays consistent.',
     },
     {
       q: 'What can you deliver?',
